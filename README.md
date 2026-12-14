@@ -4,7 +4,7 @@ Jabalpur, Madhya Pradesh, India
 
 **Email:** durgaahirwar132006@gmail.com
 
-[CV](https://durgaahirwar132006-blip.github.io/Durga_Ahirwar_CV.pdf)) / [LinkedIn](https://www.linkedin.com/in/durga-ahirwar-544060389/) / [GitHub](https://github.com/durgaahirwar132006-blip)
+[CV](https://durgaahirwar132006-blip.github.io/Durga_Ahirwar_CV.pdf) / [LinkedIn](https://www.linkedin.com/in/durga-ahirwar-544060389/) / [GitHub](https://github.com/durgaahirwar132006-blip)
 
 ---
 
