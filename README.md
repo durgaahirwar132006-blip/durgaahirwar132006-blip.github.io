@@ -1,12 +1,10 @@
-**Quantitative Strategist | Systematic Equity Research**
+### Quantitative Strategist , Systematic Equity Research
 
 Jabalpur, Madhya Pradesh, India
 
-<br>
-
 **Email:** durgaahirwar132006@gmail.com
 
-[CV (PDF)](Durga_Ahirwar_CV.pdf) / [LinkedIn](https://www.linkedin.com/in/durga-ahirwar-544060389/) / [GitHub](https://github.com/durgaahirwar132006-blip)
+[CV ]file:///C:/Users/Hp/Downloads/Durga_Ahirwar_CV.pdf / [LinkedIn](https://www.linkedin.com/in/durga-ahirwar-544060389/) / [GitHub](https://github.com/durgaahirwar132006-blip)
 
 ---
 
@@ -50,7 +48,7 @@ Indian Institute of Technology Indore | 9.6 CGPA
 **B.Sc. Mathematics**  
 IIITDM Jabalpur | 9.52 CGPA
 
-## Selected Research Project
+## Project
 
 **NIFTY 50 Volatility Features & XGBoost Meta-Labeling**
 
