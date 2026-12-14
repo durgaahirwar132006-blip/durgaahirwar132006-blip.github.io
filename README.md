@@ -12,8 +12,6 @@ Jabalpur, Madhya Pradesh, India
   <img src="https://imgs.xkcd.com/comics/motivation.png" width="680" alt="XKCD Motivation comic">
 </p>
 
-*Comic: [Motivation — XKCD #2154](https://xkcd.com/2154/), by Randall Munroe.*
-
 ---
 
 I work in quantitative research and systematic equity strategy development. My work involves researching trading strategies, portfolio construction, financial modelling, backtesting, and live strategy monitoring.
