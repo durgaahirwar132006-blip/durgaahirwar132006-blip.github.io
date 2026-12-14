@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Durga Ahirwar</title>
+<meta name="description" content="Durga Ahirwar, quantitative strategist working on systematic equity strategies in Indian markets.">
+<style>
+  :root { --bg:#fbfbf9; --text:#1d2329; --muted:#5d6670; --link:#1f4f8f; --rule:#dcdfe2; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14181d; --text:#e6e9ec; --muted:#9aa4ae; --link:#8db7ee; --rule:#2c333a; } }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 42rem; padding: 3rem 1.25rem 4rem; color: var(--text);
+         font: 1.0625rem/1.65 Charter, "Iowan Old Style", Georgia, "Times New Roman", serif; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2.4rem 0 .6rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+  p, ul { margin: 0 0 .9rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .35rem; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  .muted { color: var(--muted); }
+  .when { color: var(--muted); font-style: italic; margin: 0 0 .3rem; }
+  .role { margin: 0 0 .1rem; }
+  .links { margin: 0 0 1.6rem; }
+  .links a + a::before { content: "/"; color: var(--muted); margin: 0 .55rem 0 .35rem; display: inline-block; }
+  .item { margin-bottom: 1.3rem; }
+  .item p { margin-bottom: .3rem; }
+  .item .links { margin-top: .5rem; }
+</style>
+</head>
+<body>
+<main id="app"><noscript><p>Please enable JavaScript to view this page.</p></noscript></main>
+<script src="content.js"></script>
+<script>
+(function () {
+  var app = document.getElementById("app");
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function addLinks(parent, links, cls) {
+    var wrap = el("p", cls);
+    var n = 0;
+    (links || []).forEach(function (l) {
+      if (!l.url) return;
+      var a = el("a", "", l.label); a.href = l.url;
+      if (l.url.indexOf("http") === 0) { a.rel = "noopener"; }
+      wrap.appendChild(a); n++;
+    });
+    if (n) parent.appendChild(wrap);
+  }
+  function section(title) { app.appendChild(el("h2", "", title)); }
+
+  document.title = SITE.name;
+  app.appendChild(el("h1", "", SITE.name));
+  app.appendChild(el("p", "muted", SITE.tagline));
+  addLinks(app, SITE.links, "links");
+  if (SITE.about) app.appendChild(el("p", "", SITE.about));
+
+  if (SITE.experience && SITE.experience.length) {
+    section("Experience");
+    SITE.experience.forEach(function (x) {
+      var box = el("div", "item");
+      var role = el("p", "role"); role.appendChild(el("strong", "", x.title));
+      role.appendChild(document.createTextNode(", " + x.org + (x.place ? ", " + x.place : "")));
+      box.appendChild(role);
+      box.appendChild(el("p", "when", x.dates));
+      var ul = el("ul"); (x.bullets || []).forEach(function (b) { ul.appendChild(el("li", "", b)); });
+      box.appendChild(ul); app.appendChild(box);
+    });
+  }
+  if (SITE.projects && SITE.projects.length) {
+    section("Projects");
+    SITE.projects.forEach(function (p) {
+      var box = el("div", "item");
+      var h = el("p", "role"); h.appendChild(el("strong", "", p.name)); box.appendChild(h);
+      if (p.meta) box.appendChild(el("p", "when", p.meta));
+      box.appendChild(el("p", "", p.text));
+      addLinks(box, p.links, "links"); app.appendChild(box);
+    });
+  }
+  if (SITE.education && SITE.education.length) {
+    section("Education");
+    SITE.education.forEach(function (e) {
+      var box = el("div", "item");
+      var h = el("p", "role"); h.appendChild(el("strong", "", e.school)); box.appendChild(h);
+      box.appendChild(el("p", "", e.degree));
+      box.appendChild(el("p", "when", [e.dates, e.grade].filter(Boolean).join(" · ")));
+      app.appendChild(box);
+    });
+  }
+  if (SITE.skills && SITE.skills.length) {
+    section("Skills");
+    var sp = el("p");
+    SITE.skills.forEach(function (s, i) {
+      if (i) sp.appendChild(document.createElement("br"));
+      sp.appendChild(el("strong", "", s.label + ": "));
+      sp.appendChild(document.createTextNode(s.text));
+    });
+    app.appendChild(sp);
+  }
+  if (SITE.interests) { section("Research interests"); app.appendChild(el("p", "", SITE.interests)); }
+})();
+</script>
+</body>
+</html>
