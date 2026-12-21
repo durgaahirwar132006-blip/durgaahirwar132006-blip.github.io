@@ -1,4 +1,4 @@
-### Quantitative Strategist , Systematic Equity Research
+### Quantitative Research | AI & Machine Learning 
 
 Jabalpur, Madhya Pradesh, India
 
@@ -14,9 +14,9 @@ Jabalpur, Madhya Pradesh, India
 
 ---
 
-I work in quantitative research and systematic equity strategy development. My work involves researching trading strategies, portfolio construction, financial modelling, backtesting, and live strategy monitoring.
+I work at the intersection of mathematics, statistics, computational research, and data-driven systems.
 
-My research interests are broadly in probability and statistics, financial mathematics, systematic trading, financial time-series analysis, market microstructure, and algorithmic trading.
+My interests include quantitative finance, machine learning, predictive modeling, and intelligent applications.
 
 ## Employment
 
@@ -37,6 +37,16 @@ My research interests are broadly in probability and statistics, financial mathe
 - Portfolio Construction and Optimization
 - Market Microstructure and HFT
 - Statistical Arbitrage
+
+## Skills
+
+
+Programming: Python, C++, SQL
+
+Data Analysis: NumPy, Pandas, Matplotlib
+Quantitative Research: Probability, Statistics, Financial Time Series, Volatility Modeling
+Machine Learning: Predictive Modeling, Feature Engineering, Model Evaluation
+AI: Deep Learning, Neural Networks, Generative AI and LLM Applications
 
 ## Education
 
