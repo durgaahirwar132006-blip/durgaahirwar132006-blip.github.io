@@ -8,12 +8,6 @@ Jabalpur, Madhya Pradesh, India
 
 ---
 
-<p align="left">
-  <img src="https://imgs.xkcd.com/comics/motivation.png" width="680" alt="XKCD Motivation comic">
-</p>
-
----
-
 I work at the intersection of mathematics, statistics, computational research, and data-driven systems.
 
 My interests include quantitative finance, machine learning, predictive modeling, and intelligent applications.
